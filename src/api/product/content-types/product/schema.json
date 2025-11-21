@@ -40,6 +40,22 @@
       "allowedTypes": [
         "images"
       ]
+    },
+    "screenSize": {
+      "type": "enumeration",
+      "enum": [
+        "fourteen inch",
+        "sixteen inch"
+      ]
+    },
+    "shoeSize": {
+      "type": "enumeration",
+      "enum": [
+        "seven",
+        "eight",
+        "nine",
+        "ten"
+      ]
     }
   }
 }
